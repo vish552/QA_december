@@ -1,0 +1,3 @@
+Welcome to the QA training class
+This is Git class
+This is just the beginning or introduction of the class
